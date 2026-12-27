@@ -79,7 +79,7 @@ subprojects {
 
 // Cấu hình cụ thể cho module extension :GLVietsub
 project(":GLVietsub") {
-    version = 1
+    version = 2
 
     android {
         namespace = "com.glvietsub"
@@ -87,11 +87,11 @@ project(":GLVietsub") {
 
     cloudstream {
         authors = listOf("GLVietsub")
-        description = "Extension xem phim BL - Chỉ lấy duy nhất Catalog Phim BL, tự động bóc tách link 1080p FHD từ máy chủ Rumble Cloud, OK.ru, VK, loại bỏ chất lượng thấp."
+        description = "Extension xem phim Đam Mỹ BL từ GLVietsub (glvietsubz.com) - Chỉ lấy duy nhất Catalog Phim BL, tự động bóc tách link 1080p FHD từ máy chủ Rumble Cloud, OK.ru, VK, loại bỏ hoàn toàn chất lượng thấp dưới 1080p."
         status = 1
         tvTypes = listOf("TvSeries", "AsianDrama")
         language = "vi"
-        iconUrl = "https://www.glvietsubz.net/favicon.ico"
+        iconUrl = "https://www.glvietsubz.com/favicon.ico"
     }
 }
 
